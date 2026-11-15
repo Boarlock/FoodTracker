@@ -2,9 +2,9 @@
 ```
 [ LANGUAGES BREAKDOWN ]
 
-C#           --> 13,708 lines
-Others       --> 474 lines
+C#           --> 16,771 lines
+Others       --> 490 lines
 
-[ TOTAL LINES OF CODE: 14,182 ]
+[ TOTAL LINES OF CODE: 17,261 ]
 ```
 <!-- LANGUAGES BREAKDOWN END -->
